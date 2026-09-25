@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.kamddjhdrsd.cn/sitemap.xml
